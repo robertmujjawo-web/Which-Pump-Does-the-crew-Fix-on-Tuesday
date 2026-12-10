@@ -1,0 +1,38 @@
+[
+  {
+    "notebook": "01_part_a_framing_cleaning_eda.ipynb",
+    "cells": 32,
+    "activities": 9,
+    "markdown_cells": 20,
+    "code_cells": 12,
+    "seconds": 4.0,
+    "errors": []
+  },
+  {
+    "notebook": "02_statistical_model.ipynb",
+    "cells": 29,
+    "activities": 7,
+    "markdown_cells": 17,
+    "code_cells": 12,
+    "seconds": 4.9,
+    "errors": []
+  },
+  {
+    "notebook": "03_machine_learning.ipynb",
+    "cells": 34,
+    "activities": 8,
+    "markdown_cells": 18,
+    "code_cells": 16,
+    "seconds": 4.8,
+    "errors": []
+  },
+  {
+    "notebook": "04_text_and_decision_support.ipynb",
+    "cells": 31,
+    "activities": 8,
+    "markdown_cells": 17,
+    "code_cells": 14,
+    "seconds": 4.8,
+    "errors": []
+  }
+]
